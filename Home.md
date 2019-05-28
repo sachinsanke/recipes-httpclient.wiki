@@ -9,3 +9,5 @@ https://www.devglan.com/spring-boot/spring-boot-angular-example
 https://stackoverflow.com/questions/42708092/show-more-button-in-ngfor-in-angular2
 
 https://www.c-sharpcorner.com/article/implement-infinite-scrolling-using-angular-6/
+
+https://github.com/geli-lms/geli/blob/develop/api/src/services/ResponsiveImageService.ts
