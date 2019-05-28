@@ -5,3 +5,5 @@ https://www.baeldung.com/spring-boot-angular-web
 https://github.com/in28minutes/full-stack-with-angular-and-spring-boot
 
 https://www.devglan.com/spring-boot/spring-boot-angular-example
+
+https://stackoverflow.com/questions/42708092/show-more-button-in-ngfor-in-angular2
