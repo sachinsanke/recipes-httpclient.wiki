@@ -32,3 +32,4 @@ card layout: https://blog.codewithdan.com/10-angular-and-typescript-projects-to-
 Accordion
 
 https://www.npmjs.com/package/ngx-accordion-table
+https://www.youtube.com/watch?v=rkhH7Nk8mOM
