@@ -27,3 +27,8 @@ best example of service and card layout
 https://github.com/DanWahlin/Angular-JumpStart/blob/master/src/app/core/services/data.service.ts
 
 card layout: https://blog.codewithdan.com/10-angular-and-typescript-projects-to-take-you-from-zero-to-hero/
+
+
+Accordion
+
+https://www.npmjs.com/package/ngx-accordion-table
