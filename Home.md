@@ -17,3 +17,6 @@ https://codepen.io/_miki_/pen/YyQJKx
 
 Angular COre UI
 https://coreui.io/angular/demo/#/dashboard
+
+ReadyMade project with from Code with Dan
+https://github.com/DanWahlin/Angular-JumpStart
