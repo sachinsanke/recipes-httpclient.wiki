@@ -14,3 +14,6 @@ https://github.com/geli-lms/geli/blob/develop/api/src/services/ResponsiveImageSe
 
 card component code
 https://codepen.io/_miki_/pen/YyQJKx
+
+Angular COre UI
+https://coreui.io/angular/demo/#/dashboard
