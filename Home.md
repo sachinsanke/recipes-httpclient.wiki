@@ -33,3 +33,4 @@ Accordion
 
 https://www.npmjs.com/package/ngx-accordion-table
 https://www.youtube.com/watch?v=rkhH7Nk8mOM
+https://www.youtube.com/watch?v=2SJ9Ch8jX3A
