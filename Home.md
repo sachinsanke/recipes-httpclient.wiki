@@ -38,5 +38,8 @@ https://www.youtube.com/watch?v=2SJ9Ch8jX3A
 ngb used in jpmc https://ng-bootstrap.github.io/#/positioning
 
 
+comments components
+https://stackoverflow.com/questions/52988598/angular-6-display-comments-under-section-commented
+
 best site to learn angular
 https://codecraft.tv/courses/angular/
