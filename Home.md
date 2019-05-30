@@ -35,6 +35,8 @@ https://www.npmjs.com/package/ngx-accordion-table
 https://www.youtube.com/watch?v=rkhH7Nk8mOM
 https://www.youtube.com/watch?v=2SJ9Ch8jX3A
 
+ngb used in jpmc https://ng-bootstrap.github.io/#/positioning
+
 
 best site to learn angular
 https://codecraft.tv/courses/angular/
