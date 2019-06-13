@@ -43,3 +43,10 @@ https://stackoverflow.com/questions/52988598/angular-6-display-comments-under-se
 
 best site to learn angular
 https://codecraft.tv/courses/angular/
+
+
+
+
+circular progress component
+
+https://github.com/Feridum/angular2-circle-progress/blob/master/src/app/circle-progress/circle-progress.component.ts
