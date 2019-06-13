@@ -50,3 +50,9 @@ https://codecraft.tv/courses/angular/
 circular progress component
 
 https://github.com/Feridum/angular2-circle-progress/blob/master/src/app/circle-progress/circle-progress.component.ts
+
+
+
+
+chatting application 
+https://medium.mybridge.co/18-amazing-open-source-angular-projects-dd9e81d921ee
